@@ -3,97 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Altino: sistemas e dados para pequenas empresas</title>
-<meta name="description" content="Automação de rotinas, painéis de dados e segurança da informação para pequenas empresas do Rio de Janeiro.">
+<title>Altino: casos de energia organizados para advogados</title>
+<meta name="description" content="Sistema em desenvolvimento para escritórios de advocacia do Rio de Janeiro que atuam em casos contra distribuidoras de energia.">
 <!-- Remover a linha abaixo quando o site puder aparecer no Google. -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://izialber.com.br/altino/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Altino">
-<meta property="og:title" content="Altino: sistemas e dados para pequenas empresas">
-<meta property="og:description" content="Automação de rotinas, painéis de dados e segurança da informação.">
+<meta property="og:title" content="Altino: casos de energia organizados para advogados">
+<meta property="og:description" content="Sistema em desenvolvimento para escritórios que atuam em casos contra distribuidoras de energia.">
 <meta property="og:url" content="https://izialber.com.br/altino/">
 <link rel="icon" type="image/svg+xml" href="icone.svg">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=2">
 </head>
 <body>
 <div class="capa" id="inicio">
   <header class="dentro topo">
     <a class="marca" href="#inicio"><img src="icone.svg" alt="">Altino</a>
     <nav aria-label="Principal">
-      <a href="#servicos">Serviços</a>
+      <a href="#sistema">O sistema</a>
       <a href="#conta">Faça a conta</a>
       <a href="#etapas">Como funciona</a>
       <a class="sempre" href="#contato">Contato</a>
     </nav>
   </header>
-  <div class="dentro abre">
+  <div class="dentro abertura">
+    <h1>Os casos de energia do seu escritório em um só lugar.</h1>
     <div>
-      <h1>Seus dados já têm a resposta. Falta juntar.</h1>
-      <p>A Altino cria sistemas sob medida para pequenas empresas: automatiza a rotina de planilhas, reúne os números em um painel e protege as informações.</p>
-      <a class="botao" href="#contato">Conte o seu caso</a>
+      <p>A Altino está criando um sistema para escritórios que atuam em casos contra a Light e a Enel. Ele reúne faturas, TOI e histórico de consumo de cada cliente e mostra o que falta em cada caso.</p>
+      <a class="botao" href="#contato">Quero participar do piloto</a>
     </div>
-    <svg class="portanto" viewBox="0 0 560 520" role="img" aria-label="Três círculos em triângulo, o sinal de portanto: seus dados e as suas regras levam a uma decisão clara.">
-      <path d="M280 130 124 388" stroke="#93B4FF" stroke-width="10" stroke-linecap="round"/>
-      <path d="M280 130 436 388" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
-      <circle cx="280" cy="126" r="116" fill="#fff"/>
-      <circle cx="124" cy="388" r="116" fill="#fff"/>
-      <circle cx="436" cy="388" r="116" fill="#FBBF24"/>
-      <g fill="#0F172A">
-        <text x="280" y="121">Dados que</text><text x="280" y="148">você já tem</text>
-        <text x="124" y="383">Regras do</text><text x="124" y="410">seu negócio</text>
-        <text x="436" y="383">Decisão</text><text x="436" y="410">clara</text>
-      </g>
-    </svg>
+  </div>
+  <div class="dentro">
+    <div class="tela" id="demo">
+      <div class="lista" role="group" aria-label="Casos de exemplo"></div>
+      <div class="ficha" aria-live="polite"></div>
+    </div>
   </div>
 </div>
+<p class="dentro nota">Demonstração com casos e números fictícios. Escolha um caso para ver a ficha.</p>
 
 <main>
-<section class="faixa" id="servicos">
+<section class="faixa" id="sistema">
   <div class="dentro">
-    <h2>O que a Altino faz</h2>
-    <p class="intro">Três frentes, contratadas em separado ou juntas. Cada uma termina com algo funcionando na mão da sua equipe.</p>
+    <h2>O que o sistema vai fazer</h2>
+    <p class="intro">Menos tempo procurando documento, mais tempo no processo. Ele trabalha ao lado do software jurídico que o escritório já usa.</p>
     <div class="servicos">
       <div class="servico">
-        <h3>Automação de rotinas e planilhas</h3>
-        <div>
-          <p>Relatórios montados à mão, dados copiados de um arquivo para outro e conferências repetidas passam a rodar sozinhos.</p>
-          <p><strong>Você recebe:</strong> a rotina automatizada, um guia de uso e o treinamento de quem vai usar.</p>
-        </div>
+        <h3>Reunir os documentos</h3>
+        <p>Faturas, Termo de Ocorrência e Inspeção, cartas da distribuidora e protocolos ficam na ficha do cliente, com a lista do que ainda precisa ser pedido.</p>
       </div>
       <div class="servico">
-        <h3>Painéis e integração de dados</h3>
-        <div>
-          <p>Vendas, estoque, contas e atendimento em um só lugar, com os mesmos números para todo mundo.</p>
-          <p><strong>Você recebe:</strong> um painel atualizado, a definição escrita de cada indicador e acesso para a sua equipe.</p>
-        </div>
+        <h3>Montar o histórico de consumo</h3>
+        <p>Os valores das faturas viram uma linha do tempo em kWh, com o período cobrado em destaque. O gráfico pode ser conferido com cada fatura de origem.</p>
       </div>
       <div class="servico">
-        <h3>Segurança da informação</h3>
-        <div>
-          <p>Revisão de senhas, acessos, cópias de segurança e cuidado com dados pessoais, na medida de uma empresa pequena.</p>
-          <p><strong>Você recebe:</strong> a lista do que corrigir, em ordem de prioridade, e apoio para colocar em prática.</p>
-        </div>
+        <h3>Acompanhar cada caso</h3>
+        <p>A equipe vê a etapa, a pendência e o próximo passo de todos os casos, sem perguntar de mesa em mesa.</p>
       </div>
     </div>
-    <p class="fora">A Altino trabalha com software, dados e informação. Laudos, projetos, perícias e outros serviços de engenharia não fazem parte da oferta.</p>
+    <p class="fora">O sistema organiza documentos, soma e mostra gráficos. Ele não emite laudo, parecer nem conclusão técnica sobre a cobrança, e a estratégia do processo é sempre do advogado.</p>
   </div>
 </section>
 
 <section class="faixa conta" id="conta">
   <div class="dentro">
-    <h2>Quanto custa fazer à mão?</h2>
-    <p class="intro">Ajuste os três valores para a sua empresa. O resultado é o custo do tempo gasto hoje com a tarefa, não uma promessa de economia.</p>
+    <h2>Quanto tempo a organização toma hoje?</h2>
+    <p class="intro">Ajuste os três valores para o seu escritório. O resultado é o custo do tempo gasto hoje para reunir e conferir documentos, não uma promessa de economia.</p>
     <div class="mesa">
       <div>
-        <label class="campo" for="pessoas"><span>Pessoas na tarefa <output id="v-pessoas" for="pessoas">2</output></span><input type="range" id="pessoas" min="1" max="10" value="2"></label>
-        <label class="campo" for="horas"><span>Horas por semana, cada uma <output id="v-horas" for="horas">4 h</output></span><input type="range" id="horas" min="1" max="20" value="4"></label>
-        <label class="campo" for="valor"><span>Custo da hora de trabalho <output id="v-valor" for="valor">R$ 30</output></span><input type="range" id="valor" min="10" max="150" step="5" value="30"></label>
+        <label class="campo" for="casos"><span>Casos de energia novos por mês <output id="v-casos" for="casos">15</output></span><input type="range" id="casos" min="1" max="100" value="15"></label>
+        <label class="campo" for="horas"><span>Horas de organização por caso <output id="v-horas" for="horas">2 h</output></span><input type="range" id="horas" min="1" max="10" value="2"></label>
+        <label class="campo" for="valor"><span>Custo da hora de trabalho <output id="v-valor" for="valor">R$ 40</output></span><input type="range" id="valor" min="10" max="150" step="5" value="40"></label>
       </div>
       <div class="total" aria-live="polite">
-        <strong id="total">R$ 11.520</strong>
-        <p>por ano, considerando 48 semanas de trabalho. São <span id="tempo">384</span> horas da sua equipe.</p>
+        <strong id="total">R$ 1.200</strong>
+        <p>por mês. São <span id="tempo">30</span> horas da equipe só para organizar os casos.</p>
       </div>
     </div>
   </div>
@@ -101,12 +87,13 @@
 
 <section class="faixa" id="etapas">
   <div class="dentro">
-    <h2>Como funciona</h2>
+    <h2>Como funciona o piloto</h2>
+    <p class="intro">O sistema será construído com os primeiros escritórios, a partir da rotina deles.</p>
     <ol class="etapas">
-      <li><h3>Conversa</h3><p>Você conta o problema e mostra como a tarefa é feita hoje.</p></li>
+      <li><h3>Conversa</h3><p>Você mostra como os casos de energia são organizados hoje.</p></li>
       <li><h3>Proposta</h3><p>Escopo, preço e prazo por escrito, antes de qualquer trabalho.</p></li>
-      <li><h3>Construção</h3><p>Uma primeira versão para testar com casos reais e ajustar.</p></li>
-      <li><h3>Entrega</h3><p>Tudo funcionando, documentado e com a equipe treinada.</p></li>
+      <li><h3>Implantação</h3><p>O sistema é configurado e testado com alguns casos reais do escritório.</p></li>
+      <li><h3>Uso</h3><p>A equipe treinada passa a usar no dia a dia, com suporte.</p></li>
     </ol>
   </div>
 </section>
@@ -115,33 +102,61 @@
   <div class="dentro duas">
     <h2>Dúvidas comuns</h2>
     <div>
-      <details open><summary>Preciso trocar os programas que já uso?</summary><p>Em geral, não. O ponto de partida é o que a empresa já tem, inclusive planilhas. Se uma troca fizer sentido, ela aparece na proposta com o motivo e o custo.</p></details>
-      <details><summary>Quanto custa?</summary><p>Depende do tamanho da rotina e de quantos sistemas estão envolvidos. O preço é fechado na proposta, antes de começar.</p></details>
-      <details><summary>O atendimento é presencial?</summary><p>O trabalho é feito a distância. No Rio de Janeiro, visitas podem ser combinadas quando ajudarem a entender a rotina.</p></details>
-      <details><summary>O que acontece com os meus dados?</summary><p>São usados só para o serviço combinado. Não envie senhas nem documentos no primeiro contato. Os detalhes estão na <a href="privacidade.html">política de privacidade</a>.</p></details>
+      <details open><summary>O sistema já está pronto?</summary><p>Ainda não. A tela no topo é uma demonstração. A primeira versão será definida com os escritórios do piloto, a partir do que eles precisam.</p></details>
+      <details><summary>Ele substitui o meu software jurídico?</summary><p>Não. Processos, prazos e financeiro continuam onde estão. O sistema cuida da parte de energia: faturas, TOI e histórico de consumo.</p></details>
+      <details><summary>Ele diz se a cobrança está errada?</summary><p>Não. Ele mostra os documentos e os números organizados. Quando o caso pede uma conclusão técnica, ela deve vir de um profissional habilitado, contratado à parte.</p></details>
+      <details><summary>Quanto custa?</summary><p>O preço será apresentado na proposta, antes de começar.</p></details>
+      <details><summary>E os dados dos meus clientes?</summary><p>Não envie documentos de clientes no primeiro contato. As regras de guarda, acesso e descarte serão combinadas por escrito antes de o sistema receber qualquer documento. Veja a <a href="privacidade.html">política de privacidade</a>.</p></details>
     </div>
   </div>
 </section>
 
 <section class="faixa contato" id="contato">
   <div class="dentro">
-    <h2>Qual tarefa toma mais tempo da sua equipe?</h2>
-    <p>Descreva em poucas linhas o que é feito, quem faz e com que frequência. A conversa começa por aí.</p>
+    <h2>Seu escritório atua em casos de energia?</h2>
+    <p>Conte quantos casos chegam por mês e o que mais toma tempo da equipe. Não envie dados de clientes nesta primeira mensagem.</p>
     <a class="email" href="mailto:izialber@gmail.com?subject=Contato%20pelo%20site%20da%20Altino">izialber@gmail.com</a>
   </div>
 </section>
 </main>
 
-<footer><div class="dentro"><span>Altino, Rio de Janeiro. Marca em fase de lançamento.</span><a href="privacidade.html">Política de privacidade</a></div></footer>
+<footer><div class="dentro"><span>Altino, Rio de Janeiro. Marca em fase de lançamento, sem vínculo com a Light ou a Enel.</span><a href="privacidade.html">Política de privacidade</a></div></footer>
 
 <script>
 {
+  // Demonstração: todos os casos abaixo são fictícios.
+  const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const casos = [
+    { nome: 'Padaria, Zona Norte', tipo: 'TOI', etapa: 'Falta documento', kwh: [910, 940, 890, 620, 580, 560, 540, 570, 600, 850, 900, 930], de: 3, ate: 8,
+      docs: [['12 faturas', 1], ['TOI', 1], ['Carta de cobrança', 0], ['Protocolo de recurso', 0]], passo: 'Pedir ao cliente a carta de cobrança' },
+    { nome: 'Apartamento, Niterói', tipo: 'TOI', etapa: 'Documentos completos', kwh: [310, 325, 290, 240, 210, 190, 185, 195, 220, 250, 280, 315], de: 5, ate: 10,
+      docs: [['12 faturas', 1], ['TOI', 1], ['Carta de cobrança', 1], ['Protocolo de recurso', 1]], passo: 'Encaminhar para análise do advogado' },
+    { nome: 'Oficina, Baixada', tipo: 'Cobrança retroativa', etapa: 'Em análise', kwh: [480, 470, 495, 460, 450, 445, 430, 440, 455, 470, 485, 500], de: 0, ate: 5,
+      docs: [['12 faturas', 1], ['Aviso de cobrança', 1], ['Contrato de locação', 1]], passo: 'Conferir o período cobrado com as faturas' },
+    { nome: 'Loja, Centro', tipo: 'TOI', etapa: 'Caso novo', kwh: [720, 705, 690, 660, 640, 0, 0, 0, 0, 0, 0, 0], de: 2, ate: 4,
+      docs: [['5 de 12 faturas', 0], ['TOI', 1], ['Carta de cobrança', 0]], passo: 'Pedir as 7 faturas que faltam' }
+  ];
+  const lista = document.querySelector('.lista'), ficha = document.querySelector('.ficha');
+  const abrir = n => {
+    const c = casos[n], max = Math.max(...c.kwh);
+    [...lista.children].forEach((b, i) => b.setAttribute('aria-pressed', i === n));
+    ficha.innerHTML = `<h2>${c.nome}</h2>
+      <p class="rotulo">Consumo em kWh por mês. Em amarelo, o período cobrado (${meses[c.de]} a ${meses[c.ate]}).</p>
+      <div class="barras">${c.kwh.map((v, i) => `<div class="${i >= c.de && i <= c.ate ? 'cobrado' : ''}"><b>${v || 'falta'}</b><i style="height:${v / max * 130}px"></i><span>${meses[i]}</span></div>`).join('')}</div>
+      <ul class="docs">${c.docs.map(([d, ok]) => `<li class="${ok ? 'ok' : ''}">${d}<span>${ok ? 'recebido' : 'pendente'}</span></li>`).join('')}</ul>
+      <p class="passo"><strong>Próximo passo:</strong> ${c.passo}</p>`;
+  };
+  lista.innerHTML = casos.map(c => `<button type="button"><strong>${c.nome}</strong><span>${c.tipo}</span><em>${c.etapa}</em></button>`).join('');
+  [...lista.children].forEach((b, i) => b.addEventListener('click', () => abrir(i)));
+  abrir(0);
+}
+{
   const $ = id => document.getElementById(id);
-  const campos = ['pessoas', 'horas', 'valor'];
+  const campos = ['casos', 'horas', 'valor'];
   const calcular = () => {
-    const [p, h, v] = campos.map(id => Number($(id).value));
-    const horas = p * h * 48;
-    $('v-pessoas').textContent = p;
+    const [c, h, v] = campos.map(id => Number($(id).value));
+    const horas = c * h;
+    $('v-casos').textContent = c;
     $('v-horas').textContent = h + ' h';
     $('v-valor').textContent = 'R$ ' + v;
     $('tempo').textContent = horas.toLocaleString('pt-BR');
