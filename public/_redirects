@@ -4,3 +4,7 @@
 # Empório do Couro: rota canônica em minúsculas
 /EmporioDoCouro /emporiodocouro/ 301
 /EmporioDoCouro/* /emporiodocouro/:splat 301
+
+# Altino: rota canônica em minúsculas
+/Altino /altino/ 301
+/Altino/* /altino/:splat 301

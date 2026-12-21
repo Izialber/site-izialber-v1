@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altino: sistemas e dados para pequenas empresas</title>
+<meta name="description" content="Automação de rotinas, painéis de dados e segurança da informação para pequenas empresas do Rio de Janeiro.">
+<!-- Remover a linha abaixo quando o site puder aparecer no Google. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://izialber.com.br/altino/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Altino">
+<meta property="og:title" content="Altino: sistemas e dados para pequenas empresas">
+<meta property="og:description" content="Automação de rotinas, painéis de dados e segurança da informação.">
+<meta property="og:url" content="https://izialber.com.br/altino/">
+<link rel="icon" type="image/svg+xml" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="capa" id="inicio">
+  <header class="dentro topo">
+    <a class="marca" href="#inicio"><img src="icone.svg" alt="">Altino</a>
+    <nav aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#conta">Faça a conta</a>
+      <a href="#etapas">Como funciona</a>
+      <a class="sempre" href="#contato">Contato</a>
+    </nav>
+  </header>
+  <div class="dentro abre">
+    <div>
+      <h1>Seus dados já têm a resposta. Falta juntar.</h1>
+      <p>A Altino cria sistemas sob medida para pequenas empresas: automatiza a rotina de planilhas, reúne os números em um painel e protege as informações.</p>
+      <a class="botao" href="#contato">Conte o seu caso</a>
+    </div>
+    <svg class="portanto" viewBox="0 0 560 520" role="img" aria-label="Três círculos em triângulo, o sinal de portanto: seus dados e as suas regras levam a uma decisão clara.">
+      <path d="M280 130 124 388" stroke="#93B4FF" stroke-width="10" stroke-linecap="round"/>
+      <path d="M280 130 436 388" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="280" cy="126" r="116" fill="#fff"/>
+      <circle cx="124" cy="388" r="116" fill="#fff"/>
+      <circle cx="436" cy="388" r="116" fill="#FBBF24"/>
+      <g fill="#0F172A">
+        <text x="280" y="121">Dados que</text><text x="280" y="148">você já tem</text>
+        <text x="124" y="383">Regras do</text><text x="124" y="410">seu negócio</text>
+        <text x="436" y="383">Decisão</text><text x="436" y="410">clara</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<main>
+<section class="faixa" id="servicos">
+  <div class="dentro">
+    <h2>O que a Altino faz</h2>
+    <p class="intro">Três frentes, contratadas em separado ou juntas. Cada uma termina com algo funcionando na mão da sua equipe.</p>
+    <div class="servicos">
+      <div class="servico">
+        <h3>Automação de rotinas e planilhas</h3>
+        <div>
+          <p>Relatórios montados à mão, dados copiados de um arquivo para outro e conferências repetidas passam a rodar sozinhos.</p>
+          <p><strong>Você recebe:</strong> a rotina automatizada, um guia de uso e o treinamento de quem vai usar.</p>
+        </div>
+      </div>
+      <div class="servico">
+        <h3>Painéis e integração de dados</h3>
+        <div>
+          <p>Vendas, estoque, contas e atendimento em um só lugar, com os mesmos números para todo mundo.</p>
+          <p><strong>Você recebe:</strong> um painel atualizado, a definição escrita de cada indicador e acesso para a sua equipe.</p>
+        </div>
+      </div>
+      <div class="servico">
+        <h3>Segurança da informação</h3>
+        <div>
+          <p>Revisão de senhas, acessos, cópias de segurança e cuidado com dados pessoais, na medida de uma empresa pequena.</p>
+          <p><strong>Você recebe:</strong> a lista do que corrigir, em ordem de prioridade, e apoio para colocar em prática.</p>
+        </div>
+      </div>
+    </div>
+    <p class="fora">A Altino trabalha com software, dados e informação. Laudos, projetos, perícias e outros serviços de engenharia não fazem parte da oferta.</p>
+  </div>
+</section>
+
+<section class="faixa conta" id="conta">
+  <div class="dentro">
+    <h2>Quanto custa fazer à mão?</h2>
+    <p class="intro">Ajuste os três valores para a sua empresa. O resultado é o custo do tempo gasto hoje com a tarefa, não uma promessa de economia.</p>
+    <div class="mesa">
+      <div>
+        <label class="campo" for="pessoas"><span>Pessoas na tarefa <output id="v-pessoas" for="pessoas">2</output></span><input type="range" id="pessoas" min="1" max="10" value="2"></label>
+        <label class="campo" for="horas"><span>Horas por semana, cada uma <output id="v-horas" for="horas">4 h</output></span><input type="range" id="horas" min="1" max="20" value="4"></label>
+        <label class="campo" for="valor"><span>Custo da hora de trabalho <output id="v-valor" for="valor">R$ 30</output></span><input type="range" id="valor" min="10" max="150" step="5" value="30"></label>
+      </div>
+      <div class="total" aria-live="polite">
+        <strong id="total">R$ 11.520</strong>
+        <p>por ano, considerando 48 semanas de trabalho. São <span id="tempo">384</span> horas da sua equipe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="etapas">
+  <div class="dentro">
+    <h2>Como funciona</h2>
+    <ol class="etapas">
+      <li><h3>Conversa</h3><p>Você conta o problema e mostra como a tarefa é feita hoje.</p></li>
+      <li><h3>Proposta</h3><p>Escopo, preço e prazo por escrito, antes de qualquer trabalho.</p></li>
+      <li><h3>Construção</h3><p>Uma primeira versão para testar com casos reais e ajustar.</p></li>
+      <li><h3>Entrega</h3><p>Tudo funcionando, documentado e com a equipe treinada.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faixa claro" id="duvidas">
+  <div class="dentro duas">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details open><summary>Preciso trocar os programas que já uso?</summary><p>Em geral, não. O ponto de partida é o que a empresa já tem, inclusive planilhas. Se uma troca fizer sentido, ela aparece na proposta com o motivo e o custo.</p></details>
+      <details><summary>Quanto custa?</summary><p>Depende do tamanho da rotina e de quantos sistemas estão envolvidos. O preço é fechado na proposta, antes de começar.</p></details>
+      <details><summary>O atendimento é presencial?</summary><p>O trabalho é feito a distância. No Rio de Janeiro, visitas podem ser combinadas quando ajudarem a entender a rotina.</p></details>
+      <details><summary>O que acontece com os meus dados?</summary><p>São usados só para o serviço combinado. Não envie senhas nem documentos no primeiro contato. Os detalhes estão na <a href="privacidade.html">política de privacidade</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="faixa contato" id="contato">
+  <div class="dentro">
+    <h2>Qual tarefa toma mais tempo da sua equipe?</h2>
+    <p>Descreva em poucas linhas o que é feito, quem faz e com que frequência. A conversa começa por aí.</p>
+    <a class="email" href="mailto:izialber@gmail.com?subject=Contato%20pelo%20site%20da%20Altino">izialber@gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="dentro"><span>Altino, Rio de Janeiro. Marca em fase de lançamento.</span><a href="privacidade.html">Política de privacidade</a></div></footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const campos = ['pessoas', 'horas', 'valor'];
+  const calcular = () => {
+    const [p, h, v] = campos.map(id => Number($(id).value));
+    const horas = p * h * 48;
+    $('v-pessoas').textContent = p;
+    $('v-horas').textContent = h + ' h';
+    $('v-valor').textContent = 'R$ ' + v;
+    $('tempo').textContent = horas.toLocaleString('pt-BR');
+    $('total').textContent = 'R$ ' + (horas * v).toLocaleString('pt-BR');
+  };
+  campos.forEach(id => $(id).addEventListener('input', calcular));
+  calcular();
+}
+</script>
+</body>
+</html>
