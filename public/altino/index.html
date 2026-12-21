@@ -3,90 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Altino: sistema para advogados em casos de TOI</title>
-<meta name="description" content="Sistema em desenvolvimento para escritórios de advocacia do Rio de Janeiro que atuam em casos contra distribuidoras de energia.">
+<title>Altino: parecer técnico para TOI e contas de energia</title>
+<meta name="description" content="Parecer técnico, quesitos, acompanhamento de perícia e conferência de faturas de energia no Rio de Janeiro.">
 <!-- Remover a linha abaixo quando o site puder aparecer no Google. -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://izialber.com.br/altino/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Altino">
-<meta property="og:title" content="Altino: sistema para advogados em casos de TOI">
-<meta property="og:description" content="Sistema em desenvolvimento para escritórios que atuam em casos contra distribuidoras de energia.">
+<meta property="og:title" content="Altino: parecer técnico para TOI e contas de energia">
+<meta property="og:description" content="Parecer técnico, quesitos, acompanhamento de perícia e conferência de faturas de energia no Rio de Janeiro.">
 <meta property="og:url" content="https://izialber.com.br/altino/">
 <link rel="icon" type="image/svg+xml" href="icone.svg">
-<link rel="stylesheet" href="estilo.css?v=3">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
 <div class="capa" id="inicio">
   <header class="dentro topo">
     <a class="marca" href="#inicio"><img src="icone.svg" alt="">Altino</a>
     <nav aria-label="Principal">
-      <a href="#sistema">O sistema</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#responsavel">Quem assina</a>
       <a href="#conferencia">Documentos do TOI</a>
-      <a href="#piloto">Piloto</a>
+      <a href="#sistema">Sistema</a>
       <a class="sempre" href="#contato">Contato</a>
     </nav>
   </header>
   <div class="dentro abertura">
-    <h1>O sistema para escritórios que contestam TOI da Light e da Enel.</h1>
+    <h1>Engenharia elétrica para quem recebeu um TOI ou desconfia da conta de luz.</h1>
     <div>
-      <p>Faturas, consumo em kWh e cada etapa que a ANEEL exige da distribuidora, reunidos em uma ficha por cliente. Em desenvolvimento, aberto a escritórios para o piloto.</p>
-      <div class="acoes"><a class="botao" href="#contato">Quero participar do piloto</a><a class="elo" href="#conferencia">Conferir os documentos de um TOI</a></div>
+      <p>Parecer técnico, quesitos e acompanhamento de perícia em casos da Light e da Enel, para advogados, empresas e consumidores do Rio de Janeiro.</p>
+      <div class="acoes"><a class="botao" href="#contato">Falar sobre o meu caso</a><a class="elo" href="#conferencia">Conferir os documentos de um TOI</a></div>
     </div>
   </div>
   <div class="dentro">
-    <div class="tela" id="demo">
-      <div class="lista" role="group" aria-label="Casos de exemplo"></div>
-      <div class="ficha" aria-live="polite"></div>
+    <div class="tela">
+      <div class="perguntas">
+        <h2>O que a análise procura responder</h2>
+        <ul>
+          <li>O consumo mudou mesmo no período cobrado?</li>
+          <li>O cálculo segue um dos critérios da ANEEL?</li>
+          <li>O período cobrado está demonstrado?</li>
+          <li>O medidor foi avaliado com aviso prévio?</li>
+        </ul>
+      </div>
+      <div class="ficha">
+        <p class="rotulo">Consumo em kWh por mês. Em amarelo, o período cobrado no TOI.</p>
+        <div class="barras" id="barras"></div>
+      </div>
     </div>
   </div>
 </div>
-<p class="dentro nota">Demonstração com casos e números fictícios. Escolha um caso para ver a ficha.</p>
+<p class="dentro nota">Exemplo com números fictícios.</p>
 
 <main>
-<section class="faixa" id="sistema">
+<section class="faixa" id="servicos">
   <div class="dentro">
-    <h2>Do arquivo solto ao caso pronto para o advogado</h2>
-    <div class="antes">
-      <div class="solto" aria-label="Como os documentos costumam chegar">
-        <p>Como chega</p>
-        <ul><li>fatura_marco(2).pdf</li><li>foto do TOI no WhatsApp</li><li>áudio do cliente, 4 min</li><li>carta da Light, ilegível</li><li>planilha_consumo_FINAL.xlsx</li></ul>
-      </div>
-      <div class="pronto">
-        <p>Como fica na Altino</p>
-        <dl>
-          <div><dt>Consumo mês a mês</dt><dd>Valores das faturas em um gráfico em kWh, com o período cobrado em destaque e ligação com a fatura de origem.</dd></div>
-          <div><dt>Etapas do TOI</dt><dd>Entrega, aviso da avaliação técnica, critério do cálculo e última inspeção: o que tem documento e o que falta localizar.</dd></div>
-          <div><dt>Próximo passo</dt><dd>A pendência de cada caso, visível para toda a equipe.</dd></div>
-        </dl>
-      </div>
+    <h2>Três serviços, cada um com escopo e preço combinados antes</h2>
+    <div class="servicos">
+      <div class="servico"><h3>Parecer técnico sobre TOI</h3><div><p>Para quem recebeu a cobrança ou para o advogado que vai contestá-la. A análise reúne o TOI, o histórico de consumo e a memória de cálculo.</p><p><strong>Você recebe</strong> um parecer escrito, com a conclusão técnica, os cálculos refeitos quando os documentos permitem e a ART do serviço.</p></div></div>
+      <div class="servico"><h3>Assistência técnica no processo</h3><div><p>Para escritórios de advocacia com ação em andamento, do pedido de perícia até a resposta ao laudo.</p><p><strong>Você recebe</strong> os quesitos para o perito, o acompanhamento da perícia e a análise técnica do laudo. Cada etapa pode ser contratada separadamente.</p></div></div>
+      <div class="servico"><h3>Conferência de faturas de energia</h3><div><p>Para empresas e condomínios que querem saber se pagam a tarifa certa. A análise passa por leituras, modalidade tarifária, demanda contratada e energia reativa.</p><p><strong>Você recebe</strong> um relatório com o que está correto, o que merece contestação e o que pode ser ajustado no contrato.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="faixa claro">
+<section class="faixa claro" id="responsavel">
+  <div class="dentro duas">
+    <h2>Quem faz a análise é quem assina</h2>
+    <div>
+      <p class="nome"><mark class="falta">Nome completo a confirmar</mark></p>
+      <p class="cargo">Engenharia Elétrica, Crea-RJ <mark class="falta">número a confirmar</mark></p>
+      <p class="sobre">Altino é a marca do trabalho deste profissional. Os serviços de engenharia são contratados diretamente com ele, como pessoa física, e cada um tem ART registrada no Crea. Quem lê os documentos e faz os cálculos é a mesma pessoa que responde pelo resultado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="etapas">
   <div class="dentro">
-    <h2>Trabalha ao lado do que você já usa</h2>
-    <p class="intro">Não é preciso trocar de software jurídico. A Altino cuida da parte de energia, que as ferramentas gerais costumam deixar para a planilha.</p>
-    <table>
-      <thead><tr><th scope="col">No caso de TOI</th><th scope="col">Software jurídico</th><th scope="col">Altino, no piloto</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Processos, prazos e intimações</th><td>Sim</td><td>Não</td></tr>
-        <tr><th scope="row">Financeiro do escritório</th><td>Sim</td><td>Não</td></tr>
-        <tr><th scope="row">Consumo em kWh, fatura por fatura</th><td>Em geral, não</td><td class="sim">Sim</td></tr>
-        <tr><th scope="row">Período cobrado sobre o histórico</th><td>Em geral, não</td><td class="sim">Sim</td></tr>
-        <tr><th scope="row">Etapas da Resolução 1.000 da ANEEL</th><td>Em geral, não</td><td class="sim">Sim</td></tr>
-      </tbody>
-    </table>
-    <p class="fora">O sistema organiza documentos, soma e mostra gráficos. Ele não emite laudo, parecer nem conclusão técnica sobre a cobrança, e a estratégia do processo é sempre do advogado.</p>
+    <h2>Do primeiro contato à entrega</h2>
+    <ol class="etapas">
+      <li><h3>Contato</h3><p>Você conta o caso em poucas linhas, sem enviar documentos.</p></li>
+      <li><h3>Proposta</h3><p>Escopo, preço e prazo por escrito, com a lista do que será preciso.</p></li>
+      <li><h3>Análise</h3><p>Leitura dos documentos e cálculos. Se faltar algo, você é avisado.</p></li>
+      <li><h3>Entrega</h3><p>Documento assinado, com ART, e uma conversa para tirar dúvidas.</p></li>
+    </ol>
   </div>
 </section>
 
 <section class="faixa conta" id="conferencia">
   <div class="dentro">
     <h2>Confira os documentos de um TOI</h2>
-    <p class="intro">São 8 documentos e informações. Marque o que já está na pasta do cliente. No fim, copie a lista do que falta pedir. Nada do que você marca sai do seu navegador.</p>
+    <p class="intro">São 8 documentos e informações. Marque o que você já tem. No fim, copie a lista do que falta pedir. Nada do que você marca sai do seu navegador.</p>
     <div class="conferir">
       <div id="pontos"></div>
       <div class="saldo" aria-live="polite">
@@ -95,20 +103,29 @@
         <button class="botao" type="button" id="copiar">Copiar o que falta</button>
       </div>
     </div>
-    <p class="intro miudo">Lista de documentos, com base nos arts. 591 a 598 da Resolução Normativa ANEEL 1.000/2021. Confira o texto vigente no site da ANEEL. Ela não avalia o medidor, o cálculo nem se a cobrança é devida, e não é laudo ou parecer. Essa análise cabe ao advogado e ao profissional habilitado que ele escolher.</p>
+    <p class="intro miudo">Lista de documentos, com base nos arts. 591 a 598 da Resolução Normativa ANEEL 1.000/2021. Confira o texto vigente no site da ANEEL. Ela não avalia o medidor, o cálculo nem se a cobrança é devida, e não é laudo ou parecer. Essa conclusão depende de análise por profissional habilitado.</p>
   </div>
 </section>
 
-<section class="faixa" id="piloto">
+<section class="faixa" id="sistema">
   <div class="dentro">
-    <h2>Como funciona o piloto</h2>
-    <p class="intro">O sistema será construído com os primeiros escritórios, a partir da rotina deles.</p>
-    <ol class="etapas">
-      <li><h3>Conversa</h3><p>Você mostra como os casos de energia são organizados hoje.</p></li>
-      <li><h3>Proposta</h3><p>Escopo, preço e prazo por escrito, antes de qualquer trabalho.</p></li>
-      <li><h3>Implantação</h3><p>O sistema é configurado e testado com alguns casos reais do escritório.</p></li>
-      <li><h3>Uso</h3><p>A equipe treinada passa a usar no dia a dia, com suporte.</p></li>
-    </ol>
+    <h2>Para escritórios com muitos casos, um sistema que organiza tudo</h2>
+    <p class="intro">Complemento em desenvolvimento, aberto a escritórios para o piloto. Funciona ao lado do software jurídico que você já usa.</p>
+    <div class="antes">
+      <div class="solto" aria-label="Como os documentos costumam chegar">
+        <p>Como chega</p>
+        <ul><li>fatura_marco(2).pdf</li><li>foto do TOI no WhatsApp</li><li>áudio do cliente, 4 min</li><li>carta da Light, ilegível</li><li>planilha_consumo_FINAL.xlsx</li></ul>
+      </div>
+      <div class="pronto">
+        <p>Como fica no sistema da Altino</p>
+        <dl>
+          <div><dt>Consumo mês a mês</dt><dd>Valores das faturas em um gráfico em kWh, com o período cobrado em destaque.</dd></div>
+          <div><dt>Documentos do TOI</dt><dd>O que já foi localizado e o que falta pedir à distribuidora.</dd></div>
+          <div><dt>Próximo passo</dt><dd>A pendência de cada caso, visível para toda a equipe.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="fora">O sistema organiza documentos e mostra números. Ele não emite laudo, parecer nem conclusão técnica.</p>
   </div>
 </section>
 
@@ -116,53 +133,34 @@
   <div class="dentro duas">
     <h2>Dúvidas comuns</h2>
     <div>
-      <details open><summary>O sistema já está pronto?</summary><p>Ainda não. A tela no topo é uma demonstração. A primeira versão será definida com os escritórios do piloto, a partir do que eles precisam.</p></details>
-      <details><summary>Ele substitui o meu software jurídico?</summary><p>Não. Processos, prazos e financeiro continuam onde estão. O sistema cuida da parte de energia: faturas, TOI e histórico de consumo.</p></details>
-      <details><summary>Ele diz se a cobrança está errada?</summary><p>Não. Ele mostra os documentos e os números organizados. Quando o caso pede uma conclusão técnica, ela deve vir de um profissional habilitado, contratado à parte.</p></details>
-      <details><summary>Quanto custa?</summary><p>O preço será apresentado na proposta, antes de começar.</p></details>
-      <details><summary>E os dados dos meus clientes?</summary><p>Não envie documentos de clientes no primeiro contato. As regras de guarda, acesso e descarte serão combinadas por escrito antes de o sistema receber qualquer documento. Veja a <a href="privacidade.html">política de privacidade</a>.</p></details>
+      <details open><summary>O parecer garante que a cobrança será cancelada?</summary><p>Não. A conclusão depende do que os documentos mostram e pode ser desfavorável. A decisão é da distribuidora, da ANEEL ou do juiz.</p></details>
+      <details><summary>O serviço substitui o advogado?</summary><p>Não. O parecer trata da parte técnica. A estratégia e os pedidos no processo são do advogado.</p></details>
+      <details><summary>O que é a ART?</summary><p>É a Anotação de Responsabilidade Técnica, registrada no Crea. Ela identifica quem responde tecnicamente pelo serviço.</p></details>
+      <details><summary>Quanto custa?</summary><p>Depende do serviço e do volume de documentos. O preço vai na proposta, antes de começar.</p></details>
+      <details><summary>Preciso contratar o sistema?</summary><p>Não. Os serviços de engenharia e o sistema são independentes.</p></details>
+      <details><summary>Posso enviar os documentos agora?</summary><p>No primeiro contato, conte só o caso. A forma de envio e guarda dos documentos é combinada na proposta. Veja a <a href="privacidade.html">política de privacidade</a>.</p></details>
     </div>
   </div>
 </section>
 
 <section class="faixa contato" id="contato">
   <div class="dentro">
-    <h2>Quantos casos de TOI chegam ao seu escritório por mês?</h2>
-    <p>Conte o volume e o que mais toma tempo da equipe. Não envie dados de clientes nesta primeira mensagem.</p>
+    <h2>Conte o que aconteceu com a sua conta</h2>
+    <p>Diga se é um TOI, um processo em andamento ou uma dúvida sobre faturas. Não envie documentos nesta primeira mensagem.</p>
+    <p class="zap">WhatsApp <mark class="falta">número a confirmar</mark></p>
     <a class="email" href="mailto:izialber@gmail.com?subject=Contato%20pelo%20site%20da%20Altino">izialber@gmail.com</a>
   </div>
 </section>
 </main>
 
-<footer><div class="dentro"><span>Altino, Rio de Janeiro. Marca em fase de lançamento, sem vínculo com a Light ou a Enel.</span><a href="privacidade.html">Política de privacidade</a></div></footer>
+<footer><div class="dentro"><span>Altino, Rio de Janeiro. Serviços de engenharia prestados por <mark class="falta">nome a confirmar</mark>, Crea-RJ <mark class="falta">número a confirmar</mark>. Sem vínculo com a Light ou a Enel.</span><a href="privacidade.html">Política de privacidade</a></div></footer>
 
 <script>
 {
-  // Demonstração: todos os casos abaixo são fictícios.
+  // Exemplo da abertura: números fictícios.
   const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
-  const casos = [
-    { nome: 'Padaria, Zona Norte', etapa: 'Falta documento', kwh: [910, 940, 890, 620, 580, 560, 540, 570, 600, 850, 900, 930], de: 3, ate: 8,
-      pts: [['Cópia do TOI com recibo', 1], ['Aviso da avaliação técnica', 0], ['Critério do cálculo', 1], ['Data da última inspeção', 0]], passo: 'Pedir à distribuidora a cópia do processo de irregularidade' },
-    { nome: 'Apartamento, Niterói', etapa: 'Documentos completos', kwh: [310, 325, 290, 240, 210, 190, 185, 195, 220, 250, 280, 315], de: 5, ate: 10,
-      pts: [['Cópia do TOI com recibo', 1], ['Aviso da avaliação técnica', 1], ['Critério do cálculo', 1], ['Data da última inspeção', 1]], passo: 'Encaminhar para análise do advogado' },
-    { nome: 'Oficina, Baixada', etapa: 'Em análise', kwh: [480, 470, 495, 460, 450, 445, 430, 440, 455, 470, 485, 500], de: 0, ate: 5,
-      pts: [['Cópia do TOI com recibo', 1], ['Aviso da avaliação técnica', 1], ['Critério do cálculo', 0], ['Data da última inspeção', 1]], passo: 'Localizar a memória de cálculo da cobrança' },
-    { nome: 'Loja, Centro', etapa: 'Caso novo', kwh: [720, 705, 690, 660, 640, 0, 0, 0, 0, 0, 0, 0], de: 2, ate: 4,
-      pts: [['Cópia do TOI com recibo', 1], ['Aviso da avaliação técnica', 0], ['Critério do cálculo', 0], ['Data da última inspeção', 0]], passo: 'Pedir ao cliente as 7 faturas que faltam' }
-  ];
-  const lista = document.querySelector('.lista'), ficha = document.querySelector('.ficha');
-  const abrir = n => {
-    const c = casos[n], max = Math.max(...c.kwh);
-    [...lista.children].forEach((b, i) => b.setAttribute('aria-pressed', i === n));
-    ficha.innerHTML = `<h2>${c.nome}</h2>
-      <p class="rotulo">Consumo em kWh por mês. Em amarelo, o período cobrado (${meses[c.de]} a ${meses[c.ate]}).</p>
-      <div class="barras">${c.kwh.map((v, i) => `<div class="${i >= c.de && i <= c.ate ? 'cobrado' : ''}"><b>${v || 'falta'}</b><i style="height:${v / max * 130}px"></i><span>${meses[i]}</span></div>`).join('')}</div>
-      <ul class="docs">${c.pts.map(([d, ok]) => `<li class="${ok ? 'ok' : ''}">${d}<span>${ok ? 'localizado' : 'falta localizar'}</span></li>`).join('')}</ul>
-      <p class="passo"><strong>Próximo passo:</strong> ${c.passo}</p>`;
-  };
-  lista.innerHTML = casos.map(c => `<button type="button"><strong>${c.nome}</strong><em>${c.etapa}</em></button>`).join('');
-  [...lista.children].forEach((b, i) => b.addEventListener('click', () => abrir(i)));
-  abrir(0);
+  const kwh = [910, 940, 890, 620, 580, 560, 540, 570, 600, 850, 900, 930], max = Math.max(...kwh);
+  document.getElementById('barras').innerHTML = kwh.map((v, i) => `<div class="${i >= 3 && i <= 8 ? 'cobrado' : ''}"><b>${v}</b><i style="height:${v / max * 160}px"></i><span>${meses[i]}</span></div>`).join('');
 }
 {
   const $ = id => document.getElementById(id);
