@@ -23,7 +23,7 @@
     <a class="marca" href="#inicio"><img src="icone.svg" alt="">Altino</a>
     <nav aria-label="Principal">
       <a href="#sistema">O sistema</a>
-      <a href="#conferencia">Conferir um TOI</a>
+      <a href="#conferencia">Documentos do TOI</a>
       <a href="#piloto">Piloto</a>
       <a class="sempre" href="#contato">Contato</a>
     </nav>
@@ -32,7 +32,7 @@
     <h1>O sistema para escritórios que contestam TOI da Light e da Enel.</h1>
     <div>
       <p>Faturas, consumo em kWh e cada etapa que a ANEEL exige da distribuidora, reunidos em uma ficha por cliente. Em desenvolvimento, aberto a escritórios para o piloto.</p>
-      <div class="acoes"><a class="botao" href="#contato">Quero participar do piloto</a><a class="elo" href="#conferencia">Conferir um TOI agora</a></div>
+      <div class="acoes"><a class="botao" href="#contato">Quero participar do piloto</a><a class="elo" href="#conferencia">Conferir os documentos de um TOI</a></div>
     </div>
   </div>
   <div class="dentro">
@@ -85,8 +85,8 @@
 
 <section class="faixa conta" id="conferencia">
   <div class="dentro">
-    <h2>Confira um TOI em 8 pontos</h2>
-    <p class="intro">Marque o que já está nos documentos do cliente. No fim, copie a lista do que falta pedir. Nada do que você marca sai do seu navegador.</p>
+    <h2>Confira os documentos de um TOI</h2>
+    <p class="intro">São 8 documentos e informações. Marque o que já está na pasta do cliente. No fim, copie a lista do que falta pedir. Nada do que você marca sai do seu navegador.</p>
     <div class="conferir">
       <div id="pontos"></div>
       <div class="saldo" aria-live="polite">
@@ -95,7 +95,7 @@
         <button class="botao" type="button" id="copiar">Copiar o que falta</button>
       </div>
     </div>
-    <p class="intro miudo">Lista informativa, com base nos arts. 591 a 598 da Resolução Normativa ANEEL 1.000/2021. Confira o texto vigente no site da ANEEL. Não substitui a análise do advogado.</p>
+    <p class="intro miudo">Lista de documentos, com base nos arts. 591 a 598 da Resolução Normativa ANEEL 1.000/2021. Confira o texto vigente no site da ANEEL. Ela não avalia o medidor, o cálculo nem se a cobrança é devida, e não é laudo ou parecer. Essa análise cabe ao advogado e ao profissional habilitado que ele escolher.</p>
   </div>
 </section>
 
@@ -181,7 +181,7 @@
   const contar = () => {
     const f = faltam().length;
     $('achados').textContent = `${8 - f} de 8`;
-    $('resumo').textContent = f === 0 ? 'Todos os pontos têm documento localizado.' : f === 1 ? 'Falta localizar 1 ponto.' : `Faltam localizar ${f} pontos.`;
+    $('resumo').textContent = f === 0 ? 'Os 8 itens foram localizados. Isso não indica se a cobrança está certa ou errada.' : f === 1 ? 'Falta localizar 1 item.' : `Falta localizar ${f} itens.`;
     $('copiar').hidden = f === 0;
     $('copiar').textContent = 'Copiar o que falta';
   };
