@@ -69,8 +69,6 @@ nav a:hover{text-decoration:underline}
 .nome{font-size:clamp(24px,2.8vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.3}
 .cargo{margin-top:8px;font-size:19px;font-weight:650}
 .sobre{margin-top:20px;max-width:62ch;color:var(--texto2)}
-/* Dado que falta: preencher antes de publicar. */
-.falta{background:var(--ambar-claro);color:var(--tinta);padding:.05em .35em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 
 /* Conferência */
 .conta{background:var(--tinta);color:var(--branco)}
@@ -105,7 +103,6 @@ summary{cursor:pointer;font-weight:650;padding:18px 0;font-size:18px}
 details p{padding-bottom:20px;color:var(--texto2);max-width:62ch}
 .contato{background:var(--azul);color:var(--branco)}
 .contato p{font-size:19px;max-width:52ch;margin:18px 0 28px}
-.contato .zap{font-weight:650;margin:0 0 12px}
 .email{display:inline-block;color:inherit;font-weight:700;font-size:clamp(23px,4vw,46px);letter-spacing:-.03em;text-decoration-thickness:2px;overflow-wrap:anywhere}
 footer{background:var(--tinta);color:#CBD5E1;font-size:15px}
 footer .dentro{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:28px}
