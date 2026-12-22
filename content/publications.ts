@@ -10,6 +10,8 @@ export interface Publication {
   summaryPt: string;
   summaryEn: string;
   link: string | null;
+  /** Página v2: coautores, mostrados depois do veículo. */
+  coauthors?: string;
 }
 
 // Fontes: Currículo Lattes (http://lattes.cnpq.br/3216603966162180, atualizado em 06/01/2026)
@@ -41,6 +43,7 @@ export const publications: Publication[] = [
     summaryEn:
       'Systematic literature review on the development of the IoT industry in South America. Co-authored with Douglas Castro da Silva and Bryan Alexander Saravia.',
     link: 'https://doi.org/10.22161/ijaers.96.39',
+    coauthors: 'Douglas Castro da Silva e Bryan Alexander Saravia',
   },
   {
     id: 'evasao-engenharia',
@@ -54,6 +57,7 @@ export const publications: Publication[] = [
     summaryEn:
       'Work on a discrete-event simulation tool to support the analysis of dropout rates in engineering programs. Co-authored with Uilton Cesar Peres Junior and Igor Leão dos Santos.',
     link: 'https://doi.org/10.37702/2175-957x.cobenge.2023.4598',
+    coauthors: 'Uilton Cesar Peres Junior e Igor Leão dos Santos',
   },
   {
     id: 'capitulo-jornada-officeless',

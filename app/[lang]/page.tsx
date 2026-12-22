@@ -1,4 +1,5 @@
 import { getDictionary, locales, type Locale } from '@/content/dictionaries';
+import HomeV2 from '@/components/v2/HomeV2';
 import Hero from '@/components/Hero';
 import PublicationsSection from '@/components/PublicationsSection';
 import TimelineSection from '@/components/TimelineSection';
@@ -14,6 +15,10 @@ export default function LocalePage({
   params: { lang: Locale };
 }) {
   const dict = getDictionary(params.lang);
+
+  if (params.lang === 'pt') {
+    return <HomeV2 dict={dict} />;
+  }
 
   return (
     <>

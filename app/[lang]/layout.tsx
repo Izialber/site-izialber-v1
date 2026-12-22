@@ -47,6 +47,16 @@ export default function LangLayout({
 }) {
   const dict = getDictionary(params.lang);
 
+  // A página em português usa a v2, que traz cabeçalho e rodapé próprios.
+  if (params.lang === 'pt') {
+    return (
+      <>
+        <LocaleHtmlLang lang={params.lang} />
+        {children}
+      </>
+    );
+  }
+
   return (
     <>
       <LocaleHtmlLang lang={params.lang} />
