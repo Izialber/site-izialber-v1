@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import { getDictionary, locales, type Locale } from '@/content/dictionaries';
 import { siteConfig } from '@/content/site';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
 import LocaleHtmlLang from '@/components/LocaleHtmlLang';
 
 export function generateStaticParams() {
@@ -45,24 +43,10 @@ export default function LangLayout({
   children: React.ReactNode;
   params: { lang: Locale };
 }) {
-  const dict = getDictionary(params.lang);
-
-  // A página em português usa a v2, que traz cabeçalho e rodapé próprios.
-  if (params.lang === 'pt') {
-    return (
-      <>
-        <LocaleHtmlLang lang={params.lang} />
-        {children}
-      </>
-    );
-  }
-
   return (
     <>
       <LocaleHtmlLang lang={params.lang} />
-      <Header lang={params.lang} dict={dict} />
-      <main>{children}</main>
-      <Footer lang={params.lang} dict={dict} />
+      {children}
     </>
   );
 }

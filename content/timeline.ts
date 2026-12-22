@@ -15,9 +15,8 @@ export interface TimelineEntry {
   rows?: [number, number];
 }
 
-/** Página v2: ano mostrado no topo de cada linha da grade. */
+/** Página v2: ano mostrado no topo de cada linha da grade (a linha 3 é "Hoje"). */
 export const timelineYears: [number, string][] = [
-  [3, 'Hoje'],
   [4, '2026'],
   [5, '2024'],
   [6, '2022'],

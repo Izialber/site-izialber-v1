@@ -1,4 +1,4 @@
-/* Página inicial v2 (só /pt). Tudo fica dentro de .v2 para não afetar as outras páginas. */
+/* Página inicial v2 (/pt e /en). Tudo fica dentro de .v2 para não afetar as outras páginas. */
 .v2 {
   --bg: #0b1018;
   --alt: #101925;

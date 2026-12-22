@@ -5,6 +5,8 @@ export interface Publication {
   status: PublicationStatus;
   year: string;
   venue: string;
+  /** Veículo em inglês; sem este campo, usa `venue`. */
+  venueEn?: string;
   titlePt: string;
   titleEn: string;
   summaryPt: string;
@@ -23,6 +25,7 @@ export const publications: Publication[] = [
     status: 'thesis',
     year: '2021 – em andamento',
     venue: 'CEFET/RJ, Programa de Pós-Graduação em Engenharia de Produção e Sistemas. Orientador: Prof. Igor Leão dos Santos.',
+    venueEn: 'CEFET/RJ, Graduate Program in Production Engineering and Systems. Advisor: Prof. Igor Leão dos Santos.',
     titlePt: 'A aderência dos cursos de engenharia de produção do Rio de Janeiro à Indústria 4.0',
     titleEn: 'The alignment of production engineering programs in Rio de Janeiro with Industry 4.0',
     summaryPt:
@@ -50,6 +53,7 @@ export const publications: Publication[] = [
     status: 'published',
     year: '2023',
     venue: 'Anais do 51º Congresso Brasileiro de Educação em Engenharia (COBENGE 2023)',
+    venueEn: 'Proceedings of the 51st Brazilian Congress on Engineering Education (COBENGE 2023)',
     titlePt: 'Uma ferramenta auxiliar para a análise da evasão em cursos de engenharia utilizando simulação por eventos discretos',
     titleEn: 'A supporting tool for analyzing dropout in engineering programs using discrete-event simulation',
     summaryPt:
@@ -64,6 +68,7 @@ export const publications: Publication[] = [
     status: 'published',
     year: '2024',
     venue: 'Capítulo de livro: "Jornada Officeless" (Org. Antonio Muniz), Brasport Livros e Multimídia, p. 158-166',
+    venueEn: 'Book chapter in "Jornada Officeless" (ed. Antonio Muniz), Brasport Livros e Multimídia, p. 158-166',
     titlePt: 'Infraestrutura e tecnologias utilizadas',
     titleEn: 'Infrastructure and technologies used',
     summaryPt: 'Capítulo sobre infraestrutura e tecnologias utilizadas, publicado no livro "Jornada Officeless".',
@@ -75,6 +80,7 @@ export const publications: Publication[] = [
     status: 'accepted',
     year: '2026',
     venue: 'COBENGE 2026, Congresso Brasileiro de Educação em Engenharia (Sessões Técnicas)',
+    venueEn: 'COBENGE 2026, Brazilian Congress on Engineering Education (Technical Sessions)',
     titlePt: 'Alinhamento dos projetos pedagógicos dos cursos de engenharia de produção às Diretrizes Curriculares Nacionais de 2019: uma análise documental no município do Rio de Janeiro',
     titleEn: 'Alignment of production engineering pedagogical projects with the 2019 National Curriculum Guidelines: a documentary analysis in the city of Rio de Janeiro',
     summaryPt:
@@ -88,6 +94,7 @@ export const publications: Publication[] = [
     status: 'accepted',
     year: '2026',
     venue: 'ENEGEP 2026, Encontro Nacional de Engenharia de Produção (ABEPRO)',
+    venueEn: 'ENEGEP 2026, Brazilian National Meeting of Production Engineering (ABEPRO)',
     titlePt: 'Curricularização da Indústria 4.0 nos cursos de engenharia de produção: análise documental ponderada à luz das DCNs de 2019',
     titleEn: 'Curricularization of Industry 4.0 in production engineering programs: a documentary analysis weighted against the 2019 National Curriculum Guidelines (DCNs)',
     summaryPt:

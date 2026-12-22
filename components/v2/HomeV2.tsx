@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Source_Serif_4 } from 'next/font/google';
-import type { Dictionary } from '@/content/dictionaries';
-import { homeV2 } from '@/content/home-v2';
+import type { Dictionary, Locale } from '@/content/dictionaries';
+import { homePhoto, homeV2 } from '@/content/home-v2';
 import { publications, type Publication } from '@/content/publications';
 import { siteConfig } from '@/content/site';
 import {
@@ -20,6 +20,17 @@ const serif = Source_Serif_4({
   display: 'swap',
 });
 
+const monthsEn: Record<string, string> = {
+  fev: 'Feb', abr: 'Apr', mai: 'May', ago: 'Aug', set: 'Sep', out: 'Oct', dez: 'Dec',
+  atual: 'present', 'em andamento': 'ongoing',
+};
+
+/** Os períodos são escritos em português em content/timeline.ts. */
+const formatPeriod = (period: string, lang: Locale) =>
+  lang === 'pt'
+    ? period
+    : period.replace(/em andamento|[a-zç]+/g, (w) => monthsEn[w] ?? w[0].toUpperCase() + w.slice(1));
+
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 
 function Facts({ items }: { items: string[][] }) {
@@ -35,7 +46,17 @@ function Facts({ items }: { items: string[][] }) {
   );
 }
 
-function Track({ entries, className }: { entries: TimelineEntry[]; className: string }) {
+function Track({
+  entries,
+  className,
+  lang,
+}: {
+  entries: TimelineEntry[];
+  className: string;
+  lang: Locale;
+}) {
+  const en = lang === 'en';
+
   return (
     <>
       {entries.map(
@@ -46,9 +67,9 @@ function Track({ entries, className }: { entries: TimelineEntry[]; className: st
               className={`it ${className}${e.id.startsWith('mba') ? ' mba' : ''}`}
               style={{ gridRow: `${e.rows[0]} / ${e.rows[1]}` }}
             >
-              <b>{e.titlePt}</b>
-              <small className="period">{e.period}</small>
-              {e.descriptionPt && <small>{e.descriptionPt}</small>}
+              <b>{en ? e.titleEn : e.titlePt}</b>
+              <small className="period">{formatPeriod(e.period, lang)}</small>
+              {e.descriptionPt && <small>{en ? e.descriptionEn : e.descriptionPt}</small>}
             </div>
           ),
       )}
@@ -56,12 +77,14 @@ function Track({ entries, className }: { entries: TimelineEntry[]; className: st
   );
 }
 
-export default function HomeV2({ dict }: { dict: Dictionary }) {
+export default function HomeV2({ lang, dict }: { lang: Locale; dict: Dictionary }) {
+  const t = homeV2[lang];
+  const en = lang === 'en';
   const status: Record<Publication['status'], string> = {
     published: dict.publications.statusPublished,
     'in-progress': dict.publications.statusInProgress,
     accepted: dict.publications.statusAccepted,
-    thesis: `${dict.publications.statusThesis} em andamento`,
+    thesis: t.thesisStatus,
   };
   const sorted = [...publications].sort((a, b) => parseInt(b.year) - parseInt(a.year));
 
@@ -72,18 +95,18 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
           <a className="logo" href="#inicio">
             {siteConfig.name}
           </a>
-          <nav aria-label="Seções">
-            <a href="#sobre">Sobre</a>
-            <a href="#atuacao">Atuação</a>
+          <nav aria-label={t.nav.label}>
+            <a href="#sobre">{t.nav.about}</a>
+            <a href="#atuacao">{t.nav.areas}</a>
             <a href="#publications">{dict.nav.publications}</a>
             <a href="#trajectory">{dict.nav.trajectory}</a>
             <a href="#contact">{dict.nav.contact}</a>
           </nav>
           <div className="lang">
-            <Link href="/pt" aria-current="page" aria-label="Português">
+            <Link href="/pt" aria-current={en ? undefined : 'page'} aria-label="Português">
               PT
             </Link>
-            <Link href="/en" aria-label="English">
+            <Link href="/en" aria-current={en ? 'page' : undefined} aria-label="English">
               EN
             </Link>
           </div>
@@ -93,13 +116,13 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
       <main>
         <section className="hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={homeV2.photo} alt={homeV2.photoAlt} width={905} height={908} />
+          <img src={homePhoto} alt={t.photoAlt} width={905} height={908} />
           <div className="in">
             <h1>
               Izialber <em>Muniz</em>
             </h1>
             <p className="lead">{dict.hero.headline}.</p>
-            <p className="role">{homeV2.role}</p>
+            <p className="role">{t.role}</p>
             <div className="btns">
               <a className="btn on" href="#publications">
                 {dict.hero.ctaPrimary}
@@ -115,23 +138,23 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
           <div className="in">
             <div className="two">
               <h2>
-                Do curso técnico ao mestrado, do chão de fábrica à <em>cibersegurança industrial</em>
+                {t.aboutTitle[0]} <em>{t.aboutTitle[1]}</em>
               </h2>
               <div className="bio soft">
-                {homeV2.bio.map((p) => (
+                {t.bio.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
               </div>
             </div>
-            <Facts items={homeV2.facts} />
+            <Facts items={t.facts} />
           </div>
         </section>
 
         <section id="atuacao" className="alt" style={{ paddingTop: 0 }}>
           <div className="in">
-            <h2>Áreas de atuação</h2>
+            <h2>{t.areasTitle}</h2>
             <ul className="areas">
-              {homeV2.areas.map(([title, text]) => (
+              {t.areas.map(([title, text]) => (
                 <li key={title}>
                   <h3>{title}</h3>
                   <p className="soft">{text}</p>
@@ -143,7 +166,7 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
 
         <section id="publications">
           <div className="in">
-            <h2>Publicações e pesquisa</h2>
+            <h2>{t.publicationsTitle}</h2>
             <ol className="pubs">
               {sorted.map((p) => (
                 <li key={p.id}>
@@ -152,10 +175,10 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
                     <small>{status[p.status]}</small>
                   </div>
                   <div>
-                    <h3>{p.titlePt}</h3>
+                    <h3>{en ? p.titleEn : p.titlePt}</h3>
                     <p>
-                      {p.venue.replace(/\.$/, '').replace('p. ', 'p.\u00a0')}.
-                      {p.coauthors && ` Com ${p.coauthors}.`}
+                      {((en && p.venueEn) || p.venue).replace(/\.$/, '').replace('p. ', 'p.\u00a0')}.
+                      {p.coauthors && ` ${t.coauthorsPrefix} ${p.coauthors.replace(' e ', en ? ' and ' : ' e ')}.`}
                     </p>
                   </div>
                   <div className="go">
@@ -177,23 +200,23 @@ export default function HomeV2({ dict }: { dict: Dictionary }) {
           <div className="in">
             <div className="two">
               <h2>
-                Duas trilhas, <em>um só percurso</em>
+                {t.timelineTitle[0]} <em>{t.timelineTitle[1]}</em>
               </h2>
-              <p className="soft">{homeV2.timelineIntro}</p>
+              <p className="soft">{t.timelineIntro}</p>
             </div>
             <div className="par">
-              <h3>Trilha profissional</h3>
-              <h3>Trilha acadêmica</h3>
+              <h3>{t.tracks[0]}</h3>
+              <h3>{t.tracks[1]}</h3>
               <i className="spine" />
-              {timelineYears.map(([row, year]) => (
+              {[[3, t.today] as [number, string], ...timelineYears].map(([row, year]) => (
                 <div key={row} className="yr" style={{ gridRow: row }} aria-hidden="true">
                   <span>{year}</span>
                 </div>
               ))}
-              <Track entries={professionalTrack} className="pro" />
-              <Track entries={academicTrack} className="aca" />
+              <Track entries={professionalTrack} className="pro" lang={lang} />
+              <Track entries={academicTrack} className="aca" lang={lang} />
             </div>
-            <Facts items={homeV2.together} />
+            <Facts items={t.together} />
           </div>
         </section>
 
